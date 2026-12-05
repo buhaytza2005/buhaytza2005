@@ -2,20 +2,20 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 September 2022 - To: 03 December 2026
+From: 30 September 2022 - To: 04 December 2026
 
-Total Time: 4,252 hrs 4 mins
+Total Time: 4,258 hrs 2 mins
 
-Other                              1,207 hrs 19 mins     >>>>>>>------------------   28.39 %
-Rust                               813 hrs 51 mins       >>>>>--------------------   19.14 %
-Python                             594 hrs 33 mins       >>>----------------------   13.98 %
-C#                                 528 hrs 44 mins       >>>----------------------   12.43 %
-Binary                             187 hrs 55 mins       >------------------------   04.42 %
-Markdown                           108 hrs 14 mins       >------------------------   02.55 %
+Other                              1,208 hrs 37 mins     >>>>>>>------------------   28.38 %
+Rust                               813 hrs 51 mins       >>>>>--------------------   19.11 %
+Python                             597 hrs 2 mins        >>>>---------------------   14.02 %
+C#                                 528 hrs 55 mins       >>>----------------------   12.42 %
+Binary                             187 hrs 55 mins       >------------------------   04.41 %
+Markdown                           108 hrs 43 mins       >------------------------   02.55 %
 Razor                              96 hrs 8 mins         >------------------------   02.26 %
 Kotlin                             78 hrs 12 mins        -------------------------   01.84 %
-HTML                               67 hrs 52 mins        -------------------------   01.60 %
-YAML                               66 hrs 19 mins        -------------------------   01.56 %
+HTML                               67 hrs 52 mins        -------------------------   01.59 %
+YAML                               66 hrs 37 mins        -------------------------   01.56 %
 ```
 
 <!--END_SECTION:waka-->
